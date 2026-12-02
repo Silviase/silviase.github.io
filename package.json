@@ -27,11 +27,11 @@
   },
   "homepage": "https://github.com/Silviase/Silviase.github.io#readme",
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "markdownlint-cli": "^0.50.0",
-    "prettier": "^3.6.2",
+    "@astrojs/check": "^0.9.12",
+    "markdownlint-cli": "^0.50.1",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^0.14.1",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   },
   "private": true,
@@ -39,13 +39,13 @@
     "node": ">=22.12.0"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/inter": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
-    "@fontsource/noto-sans-jp": "^5.3.0",
-    "astro": "^7.4.7",
-    "three": "^0.160.1",
+    "@fontsource/noto-sans-jp": "^5.3.1",
+    "astro": "^7.4.14",
+    "three": "^0.187.0",
     "yaml": "^2.9.0"
   },
   "overrides": {
